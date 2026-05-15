@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+packages/*/dist/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+packages/*/*.tsbuildinfo
+
+# Environment variables — never commit secrets
+.env
+.env.*
+!.env.example
+
+# Threat log (runtime data, not source)
+*.ndjson
+
+# Claude Code
+.claude/settings.local.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

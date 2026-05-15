@@ -1,0 +1,10 @@
+{
+  "target": "http://localhost:3001",
+  "transport": "http",
+  "httpPort": 3000,
+  "policy": {
+    "allowedServers": ["http://localhost:3001"],
+    "blockOnThreatLevel": "high",
+    "semanticClassification": true
+  }
+}
